@@ -33,8 +33,10 @@ Este inventario distingue los componentes que producen o ejecutan la solución f
 | `artifacts/modelo_final.joblib` | Pipeline serializado de Random Forest V1 con preprocesamiento | Resultado de la comparación final | Necesario para inferencia; no se debe sobrescribir |
 | `artifacts/metadata_modelo.json` | Features, parámetros, clases, split y métricas oficiales | Modelo final | Contrato documental de inferencia |
 | `src/inference.py` | Carga, validación, predicción y probabilidades | Modelo y metadatos | API de inferencia |
-| `app/streamlit_app.py` | Interfaz demostrativa sin reentrenamiento | Inferencia, modelo y `app/demo_examples.parquet` | Aplicación del prototipo |
+| `app/streamlit_app.py` | Interfaz demostrativa sin reentrenamiento | Inferencia, módulo de etiquetas, evaluación histórica, estilos, dataset supervisado y tres archivos de claves | Aplicación del prototipo |
 | `tests/` | Controles automatizados de datos, integración, artefactos e inferencia | Archivos oficiales existentes | Validación técnica |
+
+`app/demo_examples.parquet` conserva cinco filas de test para trazabilidad y pruebas. La consulta de la app usa el dataset supervisado unido a las claves oficiales.
 
 ## Relación con el informe
 

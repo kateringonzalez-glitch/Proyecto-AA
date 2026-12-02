@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.inference import load_metadata, load_model, predict, predict_proba  # noqa: E402
+from src.inference import DEPARTAMENTOS, load_metadata, load_model, outside_training_ranges, predict, predict_proba  # noqa: E402
 from src.class_labels import display_label
 from src.visual_style import COLORS  # noqa: E402
 from src.historical_evaluation import TARGET, load_test_examples, evaluate_prediction  # noqa: E402
@@ -45,7 +45,11 @@ def historical_examples():
     return load_test_examples(load_metadata()["variables"])
 
 
-metadata, model = resources()
+try:
+    metadata, model = resources()
+except (FileNotFoundError, ValueError) as exc:
+    st.error(f"No se pudo cargar el modelo o su metadata: {exc}")
+    st.stop()
 features = metadata["variables"]
 
 st.title("Categoría estadística de detecciones FIRMS")
@@ -72,7 +76,11 @@ if mode == "Ejemplo histórico":
         **{feature: info[0] for feature, info in FIELD_INFO.items()},
     }), hide_index=True)
 else:
-    references = training_references()
+    try:
+        references = training_references()
+    except (FileNotFoundError, ValueError, KeyError) as exc:
+        st.error(f"No se pudieron cargar las referencias de desarrollo: {exc}")
+        st.stop()
     st.caption("Referencias del ajuste final: train + validation (6.734 filas), sin test. "
                "Los rangos observados son orientativos y no limitan el ingreso.")
     values = {}
@@ -80,9 +88,7 @@ else:
         if feature == "departamento":
             values[feature] = st.selectbox(
                 "Departamento",
-                ["Artigas", "Canelones", "Cerro Largo", "Colonia", "Durazno", "Flores", "Florida",
-                 "Lavalleja", "Maldonado", "Montevideo", "Paysandú", "Río Negro", "Rivera", "Rocha",
-                 "Salto", "San José", "Soriano", "Tacuarembó", "Treinta y Tres"],
+                DEPARTAMENTOS,
             )
         elif feature == "mes":
             values[feature] = st.number_input("Mes", min_value=1, max_value=12, value=1, step=1)
@@ -96,9 +102,17 @@ else:
     input_data = pd.DataFrame([values])
 
 if st.button("Estimar nivel"):
-    prediction = predict(input_data, model, metadata)[0]
-    probabilities = predict_proba(input_data, model, metadata).iloc[0].rename("Probabilidad")
+    try:
+        prediction = predict(input_data, model, metadata)[0]
+        probabilities = predict_proba(input_data, model, metadata).iloc[0].rename("Probabilidad")
+    except ValueError as exc:
+        st.error(str(exc))
+        st.stop()
     if mode == "Ingreso manual":
+        outside = outside_training_ranges(values, references)
+        if outside:
+            names = ", ".join(FIELD_INFO[field][0] for field in outside)
+            st.warning(f"Fuera del rango observado en desarrollo: {names}. Interpretá la estimación con cautela.")
         st.markdown(
             f'<div style="border-left:6px solid {COLORS[display_label(prediction)]};padding:1rem">'
             f'Categoría estadística FIRMS estimada: <strong>{display_label(prediction)}</strong></div>',
@@ -121,7 +135,7 @@ if st.button("Estimar nivel"):
         st.write(f"**Evaluación binaria de presencia: {presence}.**")
         st.caption("Presencia agrupa Clúster 1, Clúster 2 y Clúster 3 como actividad. "
                    "Puede acertar la presencia y equivocarse en el nivel.")
-    st.caption("Probabilidades estimadas para las cuatro clases")
+    st.caption("Probabilidades estimadas por el clasificador para las cuatro clases (sin calibración adicional)")
     probabilities.index = probabilities.index.map(display_label)
     chart_data = probabilities.rename_axis("Clase").reset_index()
     chart = alt.Chart(chart_data).mark_bar().encode(
@@ -134,5 +148,5 @@ if st.button("Estimar nivel"):
 
 st.warning(
     "FIRMS representa detecciones térmicas. El resultado estima su nivel de actividad y no confirma "
-    "la ocurrencia de un incendio forestal."
+    "la ocurrencia de un incendio forestal. Usa meteorología de la semana objetivo y clasifica esa misma semana."
 )

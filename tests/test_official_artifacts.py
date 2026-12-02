@@ -6,7 +6,7 @@ import joblib
 import pandas as pd
 import pytest
 from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score, balanced_accuracy_score, f1_score
+from sklearn.metrics import accuracy_score, balanced_accuracy_score, classification_report, f1_score
 
 from src.inference import load_metadata, predict, predict_proba
 
@@ -96,14 +96,29 @@ def test_serialized_model_reproduces_official_test_metrics(official_resources):
     test = keys["test"].merge(data, on=KEY, how="left", validate="one_to_one")
     y_true = test[metadata["target"]]
     y_pred = model.predict(test[metadata["variables"]])
+    report = classification_report(y_true, y_pred, labels=metadata["clases"], output_dict=True)
     observed = {
         "accuracy": accuracy_score(y_true, y_pred),
         "balanced_accuracy": balanced_accuracy_score(y_true, y_pred),
+        "precision_macro": report["macro avg"]["precision"],
+        "recall_macro": report["macro avg"]["recall"],
         "f1_macro": f1_score(y_true, y_pred, average="macro"),
         "f1_weighted": f1_score(y_true, y_pred, average="weighted"),
     }
+    for label in metadata["clases"]:
+        suffix = label.lower().replace(" ", "_")
+        observed[f"precision_{suffix}"] = report[label]["precision"]
+        observed[f"recall_{suffix}"] = report[label]["recall"]
+        observed[f"f1_{suffix}"] = report[label]["f1-score"]
+    assert observed.keys() == metadata["metricas_test"].keys()
     for metric, value in observed.items():
-        assert value == pytest.approx(metadata["metricas_test"][metric], abs=1e-12)
+        assert value == pytest.approx(metadata["metricas_test"][metric], rel=0, abs=1e-12)
+
+    development = pd.concat([keys["train"], keys["validation"]]).merge(data, on=KEY, validate="one_to_one")
+    majority = development[metadata["target"]].mode().item()
+    assert f1_score(y_true, [majority] * len(test), average="macro") == pytest.approx(
+        0.19260599793174768, rel=0, abs=1e-12
+    )
 
 
 def test_official_inference_uses_existing_artifact(official_resources):

@@ -110,7 +110,7 @@ Fue seleccionada antes de consultar test por su mayor F1 macro y Balanced Accura
 
 ## Evaluación final
 
-Después de congelar modelo, variables e hiperparámetros, se entrenó con train + validation y se evaluó una sola vez sobre test.
+Después de congelar modelo, variables e hiperparámetros, se entrenó con train + validation y se realizó la evaluación principal sobre test. La sensibilidad y la demostración consultaron después las mismas claves.
 
 | Métrica | Test |
 |---|---:|
@@ -123,7 +123,7 @@ Después de congelar modelo, variables e hiperparámetros, se entrenó con train
 
 El Dummy obtuvo un F1 macro aproximado de 0,1926 en el mismo test. No se prioriza Accuracy porque `Sin detecciones` es mayoritaria y esa métrica puede ocultar diferencias importantes entre clases.
 
-El análisis posterior de sensibilidad `k=3/k=4/k=5` reutiliza test para estudiar qué ocurre al fragmentar las clases positivas, pero no se utilizó para seleccionar nuevamente el modelo ni sus hiperparámetros. Las métricas oficiales son las almacenadas en `artifacts/metadata_modelo.json` y corresponden al Pipeline serializado.
+El análisis posterior de sensibilidad `k=3/k=4/k=5` reutiliza test para estudiar qué ocurre al fragmentar las clases positivas, pero no se utilizó para seleccionar nuevamente el modelo ni sus hiperparámetros. La metadata conserva dos bloques. Las métricas de validation proceden de la selección con ajuste en train. Las métricas de test corresponden al Pipeline serializado, ajustado con train + validation.
 
 ## Limitaciones
 
@@ -182,43 +182,21 @@ PAA/
 
 Los artefactos oficiales están inventariados en [`docs/ARTEFACTOS_OFICIALES_PAA.md`](docs/ARTEFACTOS_OFICIALES_PAA.md). `archive/` conserva el Entregable 2, clasificación binaria, clustering meteorológico, Nesterov y análisis anteriores exclusivamente para trazabilidad; ninguno participa en la generación de las cifras oficiales actuales.
 
-## Instalación
+## Instalación y prototipo Streamlit
 
-Se recomienda Python 3.11 o posterior.
+Desde la raíz del repositorio, con Python 3.14.10, la versión usada en la comprobación de cierre:
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
+```sh
+python3.14 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements-inference.txt
+python -m pip check
+python -m streamlit run app/streamlit_app.py
 ```
 
-## Orden de ejecución
+La aplicación usa el modelo y la metadata de `artifacts/`, el Parquet supervisado y los tres Parquet de claves en `data/processed/modelado/splits/`. El modo histórico recupera las 1.189 etiquetas reales uniendo por departamento y fecha de inicio de semana. El modo manual usa las claves de train y validation para calcular referencias de desarrollo. `app/demo_examples.parquet` conserva cinco ejemplos para trazabilidad y pruebas.
 
-Para reconstruir los datos desde las fuentes disponibles, revisar primero:
-
-- [`docs/MANIFIESTO_DATOS_FIRMS.md`](docs/MANIFIESTO_DATOS_FIRMS.md);
-- [`docs/REPRODUCCION_CATALOGO_OPEN_METEO.md`](docs/REPRODUCCION_CATALOGO_OPEN_METEO.md);
-- `src/build_firms_department_week.py` y `src/build_firms_department_week_clean.py`;
-- `src/extract_open_meteo.py`;
-- `src/build_open_meteo_department_daily.py`;
-- `src/build_open_meteo_department_weekly.py`;
-- `src/build_firms_history_2017_2025.py`;
-- `src/build_firms_open_meteo_weekly_history.py`.
-
-La URL y fecha de descarga FIRMS originales no están disponibles, y el catálogo validado de Open-Meteo no se debe sobrescribir. Para reproducir la experimentación desde los datos integrados, ejecutar desde la raíz:
-
-1. `Calidad_Preparacion_Datos.ipynb`
-2. `Analisis_No_supervisado.ipynb`
-3. `Preparacion_Dataset_Modelado.ipynb`
-4. `experimentos/00_Preparar_Splits.ipynb`
-5. `experimentos/Experimento_01_Dummy.ipynb`
-6. `experimentos/Experimento_02_LogisticRegression.ipynb`
-7. `experimentos/Experimento_03_RandomForest.ipynb`
-8. `experimentos/Experimento_04_HistGradientBoosting.ipynb`
-9. `experimentos/Comparacion_Modelos.ipynb`
-10. `Auditoria_Coherencia_PAA.ipynb`
-
-Los notebooks experimentales reutilizan las claves de `data/processed/modelado/splits/`. En el flujo de selección, sólo `Comparacion_Modelos.ipynb` evalúa test después de fijar la solución. El análisis de sensibilidad posterior también consulta test, pero no reabre la selección del modelo.
+Para usar el dashboard integrado, configurar `PAA_ROOT` con la ruta a este repositorio. La copia seleccionada debe contener el contrato de inferencia vigente en `src/inference.py`. El dashboard LIDIA usa su propio entorno.
 
 ## Inferencia sin reentrenar
 
@@ -245,37 +223,32 @@ print(present(predict(entrada, model=modelo).tolist()))
 print(present(predict_proba(entrada, model=modelo)))
 ```
 
-La validación devuelve errores claros ante variables faltantes, nulos o inclusión accidental del conteo contemporáneo.
+La API exige las seis columnas de V1, sin nulos. Rechaza columnas prohibidas por la metadata, meses fuera de 1 a 12 o fraccionarios, departamentos ajenos a los 19 del estudio y valores meteorológicos no numéricos o no finitos. La humedad se expresa en porcentaje, el viento en m/s y la precipitación en mm. La humedad debe estar entre 0 y 100, y viento y precipitación deben ser no negativos. Los campos meteorológicos fuera de los mínimos y máximos de desarrollo generan una advertencia en el modo manual cuando la entrada es válida. El codificador interno se conserva con su configuración original.
 
-`predict` y `predict_proba` conservan los identificadores del artefacto original.
-`present` traduce los resultados para mostrarlos sin modificar el modelo, los
-datos ni el orden de las columnas de probabilidades. Los notebooks experimentales
-usan esa misma capa, incluso para encabezados de métricas por clase.
+`predict` y `predict_proba` conservan los identificadores del modelo. `present` traduce las etiquetas manteniendo la correspondencia con cada probabilidad. Las probabilidades son estimaciones del clasificador sin calibración adicional. El resultado clasifica la semana a la que corresponde la meteorología ingresada.
 
-La revisión del 24/10/2026 y sus límites de inspección están documentados en
-[`docs/AUDITORIA_INTEGRAL_PAA_2026_10_24.md`](docs/AUDITORIA_INTEGRAL_PAA_2026_10_24.md).
+## Reproducción de las métricas oficiales y pruebas
 
-## Prototipo Streamlit
+Con el entorno de inferencia activo, añadir las dependencias directas de desarrollo:
 
-```bash
-python -m streamlit run app/streamlit_app.py
+```sh
+python -m pip install -r requirements.txt -r requirements-inference.txt
+sha256sum -c docs/HASHES_ARTEFACTOS_OFICIALES.sha256
+python -m pytest tests/test_official_artifacts.py tests/test_class_presentation.py -q -ra -p no:cacheprovider
+python -m pytest -q -ra -p no:cacheprovider
 ```
 
-La interfaz carga el artefacto ya entrenado, permite elegir ejemplos históricos o ingresar variables manualmente y muestra el nivel de actividad FIRMS estimado junto con las probabilidades por clase. No reentrena el modelo.
+La secuencia carga el modelo congelado y verifica las predicciones, la matriz de confusión y las métricas de test guardadas con su precisión original. Las métricas de selección se consultan en `results/experimentos_entregable3.csv`. Mantener el historial de Git para las pruebas que comparan revisiones previas. Sin el archivo local `data/meteo_2025.parquet`, se omite el control de meteorología horaria heredada. Para una ejecución sin bytecode en el repositorio, definir `PYTHONDONTWRITEBYTECODE=1`.
 
-## Pruebas y auditoría
+Consultar [entorno comprobado](docs/ENTORNO_VALIDADO.md), [inventario](docs/ARTEFACTOS_OFICIALES_PAA.md) y [validación del prototipo](docs/INTERFAZ_Y_VALIDACION.md).
 
-```bash
-python -m pytest -q
-python -m nbconvert --to notebook --execute Auditoria_Coherencia_PAA.ipynb --inplace
-```
+## Reconstrucción de datos y reentrenamiento experimental
 
-La auditoría controla la integridad del dataset, lags históricos, particiones sin solapamiento, reserva de test, exclusión de variables prohibidas, resultados, metadata, modelo e inferencia.
+La reconstrucción desde fuentes requiere `data/firms_2018_2025.parquet`, los crudos Open-Meteo de `data/raw/` y, según la etapa, los fragmentos de extracción excluidos por Git. El Parquet regional local tiene hash registrado. Se desconoce la consulta, URL exacta y fecha de descarga FIRMS. El catálogo validado Open-Meteo se conserva versionado. Consultar el [manifiesto FIRMS](docs/MANIFIESTO_DATOS_FIRMS.md) y la [reproducción del catálogo](docs/REPRODUCCION_CATALOGO_OPEN_METEO.md) antes de considerar una reconstrucción.
 
-El entorno comprobado y los hashes de los artefactos protegidos están documentados en:
+Para reconstrucción, revisar `src/build_firms_department_week*.py`, `src/build_firms_history_2017_2025.py`, `src/extract_open_meteo.py` y `src/build_*open_meteo*.py`. Desde el panel integrado, el flujo experimental pasa por `Calidad_Preparacion_Datos.ipynb`, `Analisis_No_supervisado.ipynb`, `Preparacion_Dataset_Modelado.ipynb`, los notebooks `00…04` de `experimentos/` y `Comparacion_Modelos.ipynb`. El flujo de sensibilidad se documenta en `Analisis_Puntos_4_6_Plus.ipynb`.
 
-- [`docs/ENTORNO_VALIDADO.md`](docs/ENTORNO_VALIDADO.md);
-- [`docs/HASHES_ARTEFACTOS_OFICIALES.sha256`](docs/HASHES_ARTEFACTOS_OFICIALES.sha256).
+Usar una copia de trabajo separada para reproducir esos procesos con autorización. Los notebooks de preparación, entrenamiento y análisis pueden escribir datasets, splits, métricas, figuras y el modelo. La secuencia de verificación anterior se ejecuta desde los artefactos versionados.
 
 ## Referencias metodológicas
 

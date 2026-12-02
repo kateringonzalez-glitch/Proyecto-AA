@@ -47,3 +47,19 @@ Verificación de publicación del 22/10/2026: los 28 casos anteriores y la suite
 
 
 La presentación utiliza `class_labels.py` tanto en PAA como en el módulo integrado. `predict`, `predict_proba`, el orden de columnas del modelo y las etiquetas reales de los datasets conservan los identificadores originales. Sólo al renderizar se traduce cada etiqueta; no se ordenan ni recalculan probabilidades. Sin detecciones es la categoría previa de cero, no un clúster; los clústeres positivos siguen el orden ascendente de centroides, sin representar una escala externa de riesgo.
+
+## Contrato de entrada del cierre
+
+La API pública y el dashboard integrado usan el mismo validador. Se requieren
+las seis variables de V1. Se rechazan nulos, valores no numéricos o no finitos
+en campos numéricos, meses fuera de 1–12 o fraccionarios, departamentos fuera
+de los 19 del estudio y todas las columnas prohibidas declaradas en la metadata.
+La humedad relativa debe estar entre 0 y 100 %, el viento no puede ser negativo
+(m/s, según `config/open_meteo.json`) y la precipitación tampoco (mm).
+El pipeline serializado conserva la capacidad técnica del codificador de
+manejar una categoría no observada. La API restringe esa entrada al dominio estudiado.
+
+En modo manual, una entrada válida fuera de los mínimos o máximos observados
+en train + validation genera una advertencia y conserva la estimación.
+El gráfico muestra probabilidades del clasificador sin calibración adicional,
+asociadas a los identificadores en `model.classes_`.

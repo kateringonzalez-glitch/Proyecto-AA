@@ -1,4 +1,6 @@
 """Evaluación posterior: procedencia real, cinco resultados y ambos modos de UI."""
+import json
+
 import pandas as pd
 import pytest
 from streamlit.testing.v1 import AppTest
@@ -91,7 +93,9 @@ def test_real_cases_and_manual_ui(monkeypatch):
         assert not any(old in text for old in ("Sin actividad", "Bajo", "Moderado", "Alto"))
         assert captured[-1] == predictions[i]
         assert "Evaluación binaria de presencia" in text
-        assert len(app.get("vega_lite_chart")) == 1
+        chart = app.get("vega_lite_chart")[0]
+        spec = json.loads(chart.proto.spec)
+        assert len(spec["encoding"]["color"]["scale"]["domain"]) == 4
     app.radio[0].set_value("Ingreso manual").run(timeout=30)
     assert len(app.number_input) == 5
     assert "Temperatura máxima media semanal (°C)" in [x.label for x in app.number_input]
@@ -102,3 +106,26 @@ def test_real_cases_and_manual_ui(monkeypatch):
     assert "Evaluación multiclase" not in text
     assert "Clase real" not in text
     assert not any(old in text for old in ("Sin actividad", "Bajo", "Moderado", "Alto"))
+    app.number_input[1].set_value(-20.0)
+    app.button[0].click().run(timeout=30)
+    assert any("Fuera del rango observado" in message.value for message in app.warning)
+    assert app.get("vega_lite_chart")
+    app.number_input[2].set_value(-1.0)
+    app.button[0].click().run(timeout=30)
+    assert not app.exception
+    assert any("humedad relativa" in message.value for message in app.error)
+
+
+def test_missing_model_shows_error(monkeypatch):
+    import streamlit as st
+
+    import src.inference as inference
+
+    def missing():
+        raise FileNotFoundError("modelo_final.joblib")
+
+    st.cache_resource.clear()
+    monkeypatch.setattr(inference, "load_model", missing)
+    app = AppTest.from_file("app/streamlit_app.py").run(timeout=30)
+    assert not app.exception
+    assert any("modelo_final.joblib" in message.value for message in app.error)
