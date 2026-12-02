@@ -1,0 +1,17 @@
+configuracion,clase_real,Sin detecciones,Clúster 1,Clúster 2,Clúster 3
+Dummy,Sin detecciones,745,0,0,0
+Dummy,Clúster 1,185,0,0,0
+Dummy,Clúster 2,190,0,0,0
+Dummy,Clúster 3,68,0,0,0
+Contexto,Sin detecciones,383,113,141,108
+Contexto,Clúster 1,53,48,56,28
+Contexto,Clúster 2,43,44,51,52
+Contexto,Clúster 3,15,5,18,30
+Meteorología,Sin detecciones,535,87,98,25
+Meteorología,Clúster 1,96,28,41,20
+Meteorología,Clúster 2,80,38,50,22
+Meteorología,Clúster 3,31,10,15,12
+V1 completo,Sin detecciones,554,74,79,38
+V1 completo,Clúster 1,84,46,39,16
+V1 completo,Clúster 2,65,38,54,33
+V1 completo,Clúster 3,16,8,15,29

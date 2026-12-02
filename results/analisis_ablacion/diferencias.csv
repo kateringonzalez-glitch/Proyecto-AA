@@ -1,0 +1,4 @@
+configuracion,referencia,f1_macro,balanced_accuracy
+V1 completo,Contexto,0.0814688728752373,0.054950745465685125
+V1 completo,Meteorología,0.08076671171683142,0.09846332114523565
+Meteorología,Contexto,0.0007021611584058784,-0.043512575679550525

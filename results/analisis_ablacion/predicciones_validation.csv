@@ -1,0 +1,1189 @@
+departamento,fecha_inicio_semana,etiqueta_real,clase_real,pred_dummy,clase_dummy,pred_contexto,clase_contexto,pred_meteorologia,clase_meteorologia,pred_v1,clase_v1
+Artigas,2018-02-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Artigas,2018-02-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2018-03-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2018-04-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Artigas,2018-07-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2018-09-03,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Artigas,2018-09-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Artigas,2018-10-15,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Artigas,2018-12-03,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Artigas,2019-01-21,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2019-02-25,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2019-04-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Artigas,2019-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2019-09-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2019-10-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Artigas,2019-12-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Artigas,2020-01-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2020-03-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Artigas,2020-03-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Sin actividad,Sin detecciones
+Artigas,2020-04-13,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Artigas,2020-07-13,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Artigas,2020-08-03,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Artigas,2020-12-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Artigas,2021-01-18,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Artigas,2021-01-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2021-04-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2021-11-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Artigas,2021-11-29,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Artigas,2021-12-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2021-12-27,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Alto,Clúster 3,Alto,Clúster 3
+Artigas,2022-01-24,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Artigas,2022-04-18,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Artigas,2022-05-09,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Bajo,Clúster 1
+Artigas,2022-06-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Artigas,2022-07-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2022-07-11,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2022-08-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Artigas,2022-09-26,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Artigas,2022-10-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Artigas,2022-12-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Artigas,2023-01-23,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Artigas,2023-02-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2023-02-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2023-07-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Moderado,Clúster 2
+Artigas,2023-09-04,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2023-10-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Artigas,2023-10-23,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Artigas,2023-11-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Artigas,2024-03-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2024-03-25,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2024-08-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Artigas,2024-09-30,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Artigas,2024-10-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Artigas,2024-11-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Artigas,2024-12-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Artigas,2025-01-06,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3
+Artigas,2025-01-20,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Artigas,2025-01-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3
+Artigas,2025-02-10,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2025-03-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2025-04-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2025-04-21,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Artigas,2025-06-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2025-06-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2025-09-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Artigas,2025-11-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Canelones,2018-02-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2018-03-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2018-04-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2018-06-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2018-08-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2018-09-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Canelones,2018-10-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Canelones,2018-10-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Canelones,2019-01-14,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Canelones,2019-04-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2019-04-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Canelones,2019-07-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2019-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2019-08-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2019-09-30,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2019-12-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+Canelones,2020-01-13,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+Canelones,2020-01-20,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Canelones,2020-01-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Canelones,2020-02-17,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Canelones,2020-03-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Canelones,2020-03-09,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2020-05-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Canelones,2020-05-11,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3
+Canelones,2020-05-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2020-06-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2020-09-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3
+Canelones,2020-10-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2020-11-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Alto,Clúster 3
+Canelones,2020-12-14,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Canelones,2021-01-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Canelones,2021-03-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2021-08-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2021-09-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2021-11-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2021-12-06,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Canelones,2022-01-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2022-02-28,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2022-05-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2022-06-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2022-07-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2022-08-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3
+Canelones,2022-10-03,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Canelones,2022-10-24,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Canelones,2022-10-31,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Canelones,2022-12-05,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Canelones,2023-01-09,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Canelones,2023-04-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Canelones,2023-04-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Canelones,2023-07-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Canelones,2023-10-09,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Canelones,2023-11-13,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Canelones,2023-11-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Canelones,2024-03-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2024-04-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2024-04-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2024-06-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2024-07-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2024-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2024-09-30,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3
+Canelones,2024-11-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2025-01-20,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Canelones,2025-02-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Canelones,2025-02-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2025-03-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Canelones,2025-04-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Canelones,2025-05-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2018-01-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Cerro Largo,2018-01-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Cerro Largo,2018-03-05,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2018-04-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Cerro Largo,2018-05-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2018-06-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2018-07-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2018-09-17,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Cerro Largo,2018-10-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Cerro Largo,2018-10-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Cerro Largo,2019-03-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2019-04-15,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Cerro Largo,2019-05-06,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2019-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Cerro Largo,2019-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2019-10-28,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2020-02-24,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2020-03-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Cerro Largo,2020-05-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2020-06-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2020-07-20,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Cerro Largo,2021-01-18,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Cerro Largo,2021-02-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Cerro Largo,2021-03-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2021-04-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2021-08-30,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Moderado,Clúster 2
+Cerro Largo,2021-10-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Cerro Largo,2021-11-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Cerro Largo,2022-01-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Cerro Largo,2022-05-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2022-10-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2022-10-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Cerro Largo,2022-12-12,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Cerro Largo,2022-12-19,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Cerro Largo,2023-02-13,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2023-02-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Cerro Largo,2023-03-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2023-04-03,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+Cerro Largo,2023-05-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2023-10-16,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Cerro Largo,2023-11-06,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2023-11-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Cerro Largo,2023-12-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Cerro Largo,2024-01-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Cerro Largo,2024-02-26,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2024-04-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2024-05-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2024-05-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2024-06-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2024-07-29,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Cerro Largo,2024-09-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Cerro Largo,2024-10-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2024-10-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Cerro Largo,2024-12-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Cerro Largo,2025-01-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Cerro Largo,2025-03-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Cerro Largo,2025-04-21,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Cerro Largo,2025-09-22,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Colonia,2018-01-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Colonia,2018-01-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Colonia,2018-01-29,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Bajo,Clúster 1
+Colonia,2018-03-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2018-05-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2018-06-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2018-12-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2019-01-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Colonia,2019-02-04,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2019-06-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Colonia,2019-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2019-07-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2020-02-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2020-02-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2020-03-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2020-06-08,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Colonia,2020-07-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Colonia,2020-07-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2020-09-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Colonia,2020-10-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Moderado,Clúster 2
+Colonia,2021-05-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Colonia,2021-06-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2022-01-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2022-02-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2022-02-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2022-03-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Colonia,2022-05-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Colonia,2022-07-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2022-08-01,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3
+Colonia,2022-09-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Colonia,2022-09-26,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Colonia,2022-12-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Colonia,2022-12-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2022-12-26,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2023-01-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2023-05-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Colonia,2023-06-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Colonia,2023-06-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Colonia,2023-07-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2023-09-25,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Colonia,2023-10-23,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Colonia,2023-12-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Colonia,2024-01-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3
+Colonia,2024-04-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Colonia,2024-05-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2024-06-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2024-06-10,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Colonia,2024-07-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2024-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Colonia,2024-07-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Colonia,2024-10-14,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Colonia,2024-11-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Colonia,2024-12-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Colonia,2025-01-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2025-02-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Colonia,2025-04-21,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Bajo,Clúster 1
+Colonia,2025-05-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2025-06-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Colonia,2025-07-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Colonia,2025-09-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Colonia,2025-09-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Colonia,2025-11-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Colonia,2025-12-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2018-06-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2018-08-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2018-10-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Durazno,2018-12-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Durazno,2019-03-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2019-05-13,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2019-06-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2019-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2019-07-15,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2019-08-19,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Durazno,2019-09-16,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Durazno,2019-12-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Durazno,2020-01-13,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Durazno,2020-06-01,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2020-07-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2020-12-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Durazno,2021-01-25,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2021-02-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2021-04-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Durazno,2021-06-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2021-10-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Durazno,2021-11-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Durazno,2022-02-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2022-04-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Durazno,2022-04-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Durazno,2022-05-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2022-06-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2022-07-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2022-07-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2022-08-22,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Durazno,2022-09-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Durazno,2023-01-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Durazno,2023-03-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2023-07-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2023-08-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Durazno,2023-09-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2024-01-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Durazno,2024-01-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Durazno,2024-02-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2024-03-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2024-04-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2024-04-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2024-06-24,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2024-08-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2024-10-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Durazno,2025-01-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Durazno,2025-03-17,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2025-05-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2025-06-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2025-06-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2025-06-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2025-07-28,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2025-09-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Durazno,2025-11-03,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Durazno,2025-12-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2018-04-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2018-06-18,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Flores,2018-07-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2018-12-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Flores,2019-01-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Flores,2019-04-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2019-09-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Flores,2019-10-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2019-12-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Flores,2019-12-23,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Flores,2020-01-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Flores,2020-01-27,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Flores,2020-05-11,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Flores,2020-05-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2020-07-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Flores,2020-08-10,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Flores,2021-04-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Flores,2021-05-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2021-10-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1
+Flores,2021-10-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Flores,2022-01-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2022-01-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2022-03-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Flores,2022-04-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Flores,2022-07-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2022-10-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Flores,2022-12-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2023-01-30,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Flores,2023-02-20,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2023-04-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Flores,2023-06-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2023-07-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2023-10-23,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Flores,2023-11-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Flores,2023-12-25,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Flores,2024-02-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Flores,2024-04-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2024-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2024-11-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Flores,2024-11-18,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Flores,2024-11-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2024-12-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Flores,2025-01-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2025-02-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2025-02-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2025-04-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2025-06-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2025-07-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2025-08-11,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Flores,2025-08-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Flores,2025-09-15,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Flores,2025-10-13,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2018-03-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Florida,2018-04-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2018-08-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2018-09-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2018-10-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Florida,2018-11-12,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2018-12-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2019-01-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2019-09-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2019-10-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2019-10-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Bajo,Clúster 1
+Florida,2019-11-18,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Florida,2019-12-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Florida,2020-04-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Florida,2020-06-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2020-07-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2020-11-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Florida,2021-01-18,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Bajo,Clúster 1
+Florida,2021-04-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2021-07-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2021-07-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Florida,2021-09-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2021-10-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2021-11-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2022-06-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2022-08-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2022-08-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Alto,Clúster 3
+Florida,2022-08-15,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Alto,Clúster 3,Alto,Clúster 3
+Florida,2022-08-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Moderado,Clúster 2
+Florida,2022-09-05,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Florida,2022-10-24,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2022-10-31,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Florida,2023-02-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2023-04-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2023-06-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2023-06-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2023-09-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2023-11-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Florida,2023-11-20,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2024-05-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2024-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2024-08-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2024-11-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Florida,2024-12-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Moderado,Clúster 2
+Florida,2024-12-16,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2025-02-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2025-03-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2025-04-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2025-04-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+Florida,2025-05-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2025-09-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Florida,2025-09-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Alto,Clúster 3
+Florida,2025-09-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2025-11-03,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2025-12-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Moderado,Clúster 2
+Florida,2025-12-15,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Florida,2025-12-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Lavalleja,2018-02-19,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Lavalleja,2018-07-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2018-07-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2018-11-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Lavalleja,2018-12-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Lavalleja,2019-02-04,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Lavalleja,2019-05-13,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Lavalleja,2019-06-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2019-09-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2019-09-23,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Lavalleja,2019-11-25,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Lavalleja,2020-01-06,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Lavalleja,2020-04-20,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+Lavalleja,2020-05-18,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2020-06-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2020-07-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Lavalleja,2020-07-20,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2020-08-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2020-09-07,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Lavalleja,2020-09-14,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Lavalleja,2020-11-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Lavalleja,2020-12-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Lavalleja,2021-01-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Lavalleja,2021-05-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Lavalleja,2021-05-24,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Lavalleja,2021-08-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Lavalleja,2021-09-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2021-10-25,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Lavalleja,2021-11-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2021-12-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Lavalleja,2022-03-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2022-04-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Lavalleja,2022-04-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Lavalleja,2022-04-18,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2
+Lavalleja,2022-04-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2022-05-09,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2022-05-16,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2022-05-30,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2022-08-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Lavalleja,2022-10-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2022-12-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Lavalleja,2023-01-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Moderado,Clúster 2
+Lavalleja,2023-01-09,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Lavalleja,2023-01-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Lavalleja,2023-03-13,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2023-03-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2023-05-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Lavalleja,2023-05-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Lavalleja,2023-09-11,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Bajo,Clúster 1
+Lavalleja,2024-02-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Lavalleja,2024-03-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Lavalleja,2024-04-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-04-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-05-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-06-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-07-01,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-07-08,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-07-15,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-08-12,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3
+Lavalleja,2024-08-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-09-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-09-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2024-10-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Moderado,Clúster 2
+Lavalleja,2024-12-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Lavalleja,2025-02-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2025-03-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2025-03-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Lavalleja,2025-05-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2025-06-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2025-06-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Lavalleja,2025-08-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Lavalleja,2025-12-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Maldonado,2018-01-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Maldonado,2018-01-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Maldonado,2018-02-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Maldonado,2018-07-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2018-09-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3
+Maldonado,2018-09-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2018-10-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Maldonado,2019-01-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2019-04-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1
+Maldonado,2019-05-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2019-07-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2019-08-26,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Maldonado,2019-09-23,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Maldonado,2019-09-30,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2019-11-04,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Maldonado,2019-12-09,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Maldonado,2020-07-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2020-10-19,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2020-11-30,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Maldonado,2021-02-01,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-02-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Moderado,Clúster 2
+Maldonado,2021-03-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-03-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-04-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-05-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-06-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-07-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-08-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-09-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2021-11-22,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Maldonado,2021-12-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Maldonado,2021-12-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Maldonado,2022-01-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2022-03-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Maldonado,2022-04-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Maldonado,2022-08-15,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Maldonado,2022-09-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Maldonado,2022-10-03,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2022-11-28,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Maldonado,2023-04-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+Maldonado,2023-07-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2023-07-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2023-09-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Maldonado,2024-02-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2024-03-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2024-05-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2024-06-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2024-07-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2024-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2024-09-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2024-12-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2025-07-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2025-07-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2025-07-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Maldonado,2025-09-22,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2018-01-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2018-01-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2018-02-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2018-03-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2018-07-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2018-07-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2018-10-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Montevideo,2018-10-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Montevideo,2018-10-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Montevideo,2018-11-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2018-12-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2018-12-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2019-02-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2019-05-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2019-07-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2019-07-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2019-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2019-07-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2019-08-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2019-09-23,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Montevideo,2019-11-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2020-05-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2020-08-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2020-09-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2020-10-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2020-11-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2021-03-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2021-06-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2021-07-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2021-07-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2021-08-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2021-09-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2021-11-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2022-03-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2022-04-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Montevideo,2022-09-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Montevideo,2023-01-30,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2023-06-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2023-07-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2023-08-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2023-10-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2024-02-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2024-04-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2024-05-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2024-05-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2024-07-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2024-10-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Montevideo,2024-12-09,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2024-12-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2025-03-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Montevideo,2025-05-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2025-07-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2025-07-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2025-08-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2025-09-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2025-11-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Montevideo,2025-12-22,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Paysandú,2018-01-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2018-04-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2018-06-25,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2018-08-27,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Bajo,Clúster 1
+Paysandú,2018-12-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2019-02-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2019-03-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2019-04-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Bajo,Clúster 1
+Paysandú,2019-04-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Paysandú,2019-05-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2019-07-15,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Paysandú,2019-08-05,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Paysandú,2019-10-07,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Paysandú,2019-12-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2019-12-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2020-04-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Paysandú,2020-05-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Alto,Clúster 3
+Paysandú,2020-06-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2020-06-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2020-07-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2020-08-10,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Paysandú,2020-09-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Paysandú,2021-01-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Paysandú,2021-02-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2021-03-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2021-05-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2021-05-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3
+Paysandú,2021-06-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2021-06-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2021-08-02,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+Paysandú,2021-09-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Paysandú,2021-11-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Paysandú,2022-03-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Paysandú,2022-06-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2022-07-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2022-07-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Paysandú,2022-08-15,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Paysandú,2022-08-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Paysandú,2022-11-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Paysandú,2022-12-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2023-04-10,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Paysandú,2023-05-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2023-05-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+Paysandú,2023-06-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2023-07-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2023-11-20,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Paysandú,2024-02-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2024-04-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2024-05-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2024-06-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2024-07-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2024-09-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2024-09-16,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Paysandú,2024-11-11,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Paysandú,2024-11-18,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Paysandú,2024-12-16,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Paysandú,2025-02-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2025-03-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2025-05-12,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2025-05-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2025-06-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2025-06-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Paysandú,2025-07-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2
+Paysandú,2025-10-20,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Paysandú,2025-11-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Rivera,2018-01-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Rivera,2018-03-05,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2018-04-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2018-04-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2018-04-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2018-05-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2018-06-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Rivera,2018-07-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2018-09-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2018-10-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Rivera,2018-10-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2
+Rivera,2019-01-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2019-02-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2019-03-25,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2019-08-26,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Rivera,2019-09-23,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+Rivera,2019-10-28,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2019-11-04,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Rivera,2019-11-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Rivera,2020-03-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2020-05-11,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Rivera,2020-06-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2020-08-03,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Rivera,2020-08-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2020-09-14,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Rivera,2020-11-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2021-02-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2021-07-19,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2
+Rivera,2021-08-30,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Rivera,2021-09-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2021-12-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Rivera,2022-02-28,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2022-05-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2022-05-16,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2022-06-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2022-07-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2022-12-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Rivera,2023-03-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2023-05-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2023-06-19,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2023-08-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Alto,Clúster 3
+Rivera,2023-09-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2023-09-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Rivera,2023-10-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Rivera,2023-12-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2023-12-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2024-01-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2024-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2024-08-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2024-09-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2024-12-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Rivera,2025-01-13,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2025-02-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2025-02-17,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2025-03-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2025-06-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2025-07-21,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rivera,2025-07-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Rivera,2025-08-04,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Alto,Clúster 3
+Rivera,2025-08-18,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Rocha,2018-02-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Rocha,2018-05-21,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Rocha,2018-06-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Rocha,2018-07-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2018-07-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2018-08-27,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2018-10-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Moderado,Clúster 2
+Rocha,2018-10-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Rocha,2018-12-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Rocha,2019-01-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2019-02-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2019-03-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Rocha,2019-03-18,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Sin actividad,Sin detecciones
+Rocha,2019-04-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2019-05-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2019-05-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2019-06-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2019-08-05,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2019-08-19,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3
+Rocha,2019-08-26,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Rocha,2019-10-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2019-12-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Rocha,2019-12-09,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Rocha,2020-01-27,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Rocha,2020-02-10,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2020-04-20,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Rocha,2020-04-27,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2020-05-18,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2020-07-20,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2021-01-11,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Rocha,2021-01-18,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Rocha,2021-02-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2021-03-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2021-03-15,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2021-04-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2021-04-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Rocha,2021-06-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2021-08-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Rocha,2021-10-04,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Rocha,2021-12-20,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Rocha,2022-01-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Rocha,2022-02-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2022-05-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2022-07-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2022-11-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Rocha,2022-12-12,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Rocha,2023-03-20,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2023-04-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Rocha,2023-05-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Rocha,2023-08-07,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Rocha,2023-12-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2024-03-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2024-06-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2024-06-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2024-07-29,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2
+Rocha,2024-08-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2024-10-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Rocha,2024-11-18,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Rocha,2025-01-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Rocha,2025-02-17,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Rocha,2025-03-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2025-04-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2025-06-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2025-08-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3
+Rocha,2025-09-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+Rocha,2025-09-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Rocha,2025-10-13,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Moderado,Clúster 2
+Rocha,2025-11-17,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Río Negro,2018-01-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2018-03-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2018-04-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2018-06-25,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2018-07-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Río Negro,2018-08-27,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Río Negro,2018-10-15,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Río Negro,2018-11-19,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Río Negro,2018-11-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2
+Río Negro,2019-01-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2019-03-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2019-07-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Río Negro,2019-08-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Río Negro,2019-09-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Río Negro,2020-01-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Río Negro,2020-04-13,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Moderado,Clúster 2
+Río Negro,2020-08-17,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Río Negro,2020-09-28,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Alto,Clúster 3,Alto,Clúster 3
+Río Negro,2020-10-12,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Río Negro,2020-12-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2021-02-15,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2021-03-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2021-04-26,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Bajo,Clúster 1
+Río Negro,2021-05-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2021-08-02,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Río Negro,2021-08-23,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Río Negro,2021-11-29,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Río Negro,2021-12-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2021-12-27,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Río Negro,2022-02-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Río Negro,2022-03-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Río Negro,2022-04-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2022-08-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Río Negro,2022-09-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Alto,Clúster 3,Alto,Clúster 3
+Río Negro,2022-10-03,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Río Negro,2022-11-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+Río Negro,2022-11-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Río Negro,2022-12-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Río Negro,2023-01-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2023-03-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Río Negro,2023-04-10,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Bajo,Clúster 1
+Río Negro,2023-04-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2023-05-01,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Río Negro,2023-06-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2023-07-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Río Negro,2023-07-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Río Negro,2023-08-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Río Negro,2023-09-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3
+Río Negro,2023-10-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Río Negro,2023-11-13,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1
+Río Negro,2023-12-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2023-12-18,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2024-01-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1
+Río Negro,2024-01-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2024-02-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2024-03-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2024-04-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2024-05-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2024-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2024-09-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Alto,Clúster 3
+Río Negro,2024-10-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2024-10-28,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Río Negro,2025-04-14,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Bajo,Clúster 1
+Río Negro,2025-05-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2025-05-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2025-09-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Río Negro,2025-10-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Río Negro,2025-10-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Río Negro,2025-12-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Río Negro,2025-12-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2018-01-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2018-02-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2018-04-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2018-05-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2018-06-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2018-08-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Salto,2018-09-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2018-10-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Salto,2018-10-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2018-11-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2018-11-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2018-12-17,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2019-03-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2019-05-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2019-06-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2019-06-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2019-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2019-07-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Salto,2019-09-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2019-09-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Salto,2019-11-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2020-02-17,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2020-03-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2020-03-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2020-04-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Alto,Clúster 3,Sin actividad,Sin detecciones
+Salto,2020-04-20,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2020-05-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2020-06-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2020-06-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2020-09-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3
+Salto,2020-09-21,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2020-10-05,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2020-12-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2021-01-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2021-01-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2021-02-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2021-03-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2021-04-12,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2021-05-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2021-06-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2021-07-05,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Salto,2021-07-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2021-07-26,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Sin actividad,Sin detecciones
+Salto,2021-09-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2021-12-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2022-01-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2022-06-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2022-07-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2022-07-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2022-08-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Salto,2022-12-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Salto,2023-01-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2023-01-09,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2023-05-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2023-06-12,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2023-06-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2023-07-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2023-09-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2023-12-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2023-12-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-03-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-04-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-05-20,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-06-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2024-06-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-07-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-07-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-08-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-09-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-09-30,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-10-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-10-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-10-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-11-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2024-12-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2025-01-13,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2025-02-03,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2025-02-10,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2025-02-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2025-03-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2025-04-14,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2025-04-28,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Salto,2025-05-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Salto,2025-08-25,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Alto,Clúster 3,Bajo,Clúster 1
+Salto,2025-10-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Salto,2025-11-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+San José,2018-02-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+San José,2018-04-16,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2018-05-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Sin actividad,Sin detecciones
+San José,2018-07-09,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2018-07-30,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2018-09-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+San José,2018-10-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+San José,2018-11-12,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+San José,2018-12-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+San José,2019-01-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2019-02-11,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+San José,2019-03-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2019-04-01,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+San José,2019-06-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2019-07-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+San José,2019-07-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2019-09-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+San José,2019-12-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Alto,Clúster 3,Bajo,Clúster 1
+San José,2019-12-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+San José,2020-02-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2020-03-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2020-05-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3
+San José,2020-06-08,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1
+San José,2020-12-14,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+San José,2021-05-17,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2021-09-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2021-10-04,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+San José,2021-10-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+San José,2021-11-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2021-12-13,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+San José,2021-12-27,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2022-02-14,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+San José,2022-03-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+San José,2022-04-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+San José,2022-04-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2022-05-23,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2022-06-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2022-07-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2
+San José,2023-03-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+San José,2023-06-26,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+San José,2023-07-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2023-10-16,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+San José,2023-10-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Sin actividad,Sin detecciones
+San José,2024-02-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2024-02-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+San José,2024-02-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2024-03-04,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2024-04-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+San José,2024-07-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2024-07-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2024-08-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2024-09-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+San José,2024-12-16,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+San José,2025-05-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+San José,2025-07-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2
+San José,2025-08-18,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Bajo,Clúster 1
+San José,2025-09-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+San José,2025-09-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+San José,2025-10-13,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Soriano,2018-01-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Soriano,2018-01-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Soriano,2018-03-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Soriano,2018-04-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Soriano,2018-07-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2018-08-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Soriano,2018-10-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Soriano,2018-11-05,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Soriano,2018-12-17,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2018-12-24,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1
+Soriano,2018-12-31,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+Soriano,2019-01-21,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Soriano,2019-04-29,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2019-05-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2019-08-05,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Soriano,2019-09-16,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Soriano,2019-10-21,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Soriano,2019-12-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2020-04-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2020-07-06,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Soriano,2020-07-13,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Soriano,2020-11-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Soriano,2021-01-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2021-01-25,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2021-03-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Soriano,2021-03-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2021-06-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2021-07-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2021-08-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Moderado,Clúster 2
+Soriano,2021-09-13,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+Soriano,2021-10-04,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Soriano,2021-10-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Soriano,2021-12-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1
+Soriano,2021-12-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2022-01-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2022-02-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2022-02-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2022-09-12,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Soriano,2022-11-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2023-01-23,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2023-05-08,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Alto,Clúster 3
+Soriano,2023-06-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2023-08-07,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Soriano,2023-09-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Soriano,2023-10-09,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Soriano,2023-10-23,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Soriano,2023-12-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2024-02-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2024-04-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2024-06-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2024-07-22,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Soriano,2024-09-16,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Bajo,Clúster 1
+Soriano,2024-11-04,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Soriano,2025-05-19,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2025-06-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2025-06-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Soriano,2025-06-23,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Soriano,2025-06-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Soriano,2025-09-01,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Soriano,2025-10-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Soriano,2025-12-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Soriano,2025-12-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2018-01-01,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2018-02-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2018-03-05,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2018-03-19,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Tacuarembó,2018-06-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2018-08-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2018-10-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Tacuarembó,2018-12-10,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Tacuarembó,2019-01-21,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Tacuarembó,2019-01-28,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Tacuarembó,2019-03-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2019-03-25,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Tacuarembó,2019-05-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2019-06-10,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2019-08-19,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Tacuarembó,2019-10-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2019-12-02,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2020-01-27,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2020-02-17,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Tacuarembó,2020-04-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Tacuarembó,2020-07-13,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Tacuarembó,2020-08-03,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+Tacuarembó,2020-09-21,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Tacuarembó,2020-09-28,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Tacuarembó,2020-11-23,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2020-11-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Tacuarembó,2020-12-07,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Tacuarembó,2021-03-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2021-05-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2021-06-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2021-07-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2021-09-27,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Tacuarembó,2021-11-15,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2021-11-29,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Tacuarembó,2022-01-03,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2022-04-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2022-05-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Tacuarembó,2022-07-18,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2022-08-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Tacuarembó,2022-11-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Bajo,Clúster 1
+Tacuarembó,2022-12-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Bajo,Clúster 1
+Tacuarembó,2023-01-16,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Alto,Clúster 3
+Tacuarembó,2023-02-06,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2023-02-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2
+Tacuarembó,2023-03-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2023-06-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2023-07-03,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2023-07-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2023-08-28,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Tacuarembó,2023-10-23,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2023-10-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2024-07-22,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2024-09-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2,Alto,Clúster 3
+Tacuarembó,2024-10-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2024-10-21,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Tacuarembó,2024-11-11,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Tacuarembó,2024-12-02,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Tacuarembó,2024-12-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2024-12-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Tacuarembó,2025-03-31,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2025-04-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Tacuarembó,2025-12-08,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2018-01-08,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Treinta y Tres,2018-04-09,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1,Bajo,Clúster 1,Bajo,Clúster 1
+Treinta y Tres,2018-06-25,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2018-07-16,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2018-09-17,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2018-10-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Treinta y Tres,2019-02-04,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2019-04-01,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Treinta y Tres,2019-05-06,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2019-07-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2019-07-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2019-09-02,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2019-10-14,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2019-11-25,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Treinta y Tres,2019-12-16,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Treinta y Tres,2019-12-30,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Moderado,Clúster 2
+Treinta y Tres,2020-02-17,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Sin actividad,Sin detecciones
+Treinta y Tres,2020-03-09,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2020-05-11,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Bajo,Clúster 1,Alto,Clúster 3
+Treinta y Tres,2020-06-15,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2020-07-27,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones
+Treinta y Tres,2020-08-10,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Treinta y Tres,2020-10-26,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Treinta y Tres,2020-11-30,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Treinta y Tres,2020-12-21,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Treinta y Tres,2021-01-11,Moderado,Clúster 2,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2
+Treinta y Tres,2021-01-25,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Treinta y Tres,2021-07-12,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2022-02-14,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2022-03-07,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Treinta y Tres,2022-07-04,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2022-07-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2022-10-03,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Alto,Clúster 3
+Treinta y Tres,2022-10-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Moderado,Clúster 2,Alto,Clúster 3,Moderado,Clúster 2
+Treinta y Tres,2023-01-02,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2,Moderado,Clúster 2
+Treinta y Tres,2023-03-06,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Moderado,Clúster 2
+Treinta y Tres,2023-03-20,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2023-04-03,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Treinta y Tres,2023-10-30,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Bajo,Clúster 1,Sin actividad,Sin detecciones
+Treinta y Tres,2023-11-20,Bajo,Clúster 1,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2
+Treinta y Tres,2024-02-19,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2024-03-11,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2024-04-08,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2024-04-22,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2024-05-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2024-06-24,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2024-07-29,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Alto,Clúster 3,Moderado,Clúster 2
+Treinta y Tres,2025-01-13,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Bajo,Clúster 1,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Treinta y Tres,2025-03-31,Moderado,Clúster 2,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones,Sin actividad,Sin detecciones
+Treinta y Tres,2025-05-12,Bajo,Clúster 1,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Bajo,Clúster 1
+Treinta y Tres,2025-08-11,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Sin actividad,Sin detecciones,Alto,Clúster 3
+Treinta y Tres,2025-09-22,Moderado,Clúster 2,Sin actividad,Sin detecciones,Alto,Clúster 3,Alto,Clúster 3,Alto,Clúster 3
+Treinta y Tres,2025-11-17,Alto,Clúster 3,Sin actividad,Sin detecciones,Moderado,Clúster 2,Moderado,Clúster 2,Moderado,Clúster 2

@@ -1,0 +1,128 @@
+{
+  "fecha_utc": "2026-12-02T22:26:49.666684+00:00",
+  "versiones": {
+    "python": "3.14.10",
+    "scikit-learn": "1.8.0",
+    "numpy": "2.4.3",
+    "pandas": "3.0.1",
+    "pyarrow": "23.0.1",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2"
+  },
+  "semilla": 42,
+  "hiperparametros_rf": {
+    "n_estimators": 500,
+    "min_samples_leaf": 5,
+    "max_depth": null,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample",
+    "random_state": 42,
+    "n_jobs": -1
+  },
+  "hiperparametros_dummy": {
+    "strategy": "most_frequent",
+    "random_state": 42
+  },
+  "features": {
+    "Dummy": [],
+    "Contexto": [
+      "departamento",
+      "mes"
+    ],
+    "Meteorología": [
+      "temperature_2m_max_mean_weekly",
+      "relative_humidity_2m_min_mean_weekly",
+      "wind_speed_10m_max_mean_weekly",
+      "precipitation_sum_weekly"
+    ],
+    "V1 completo": [
+      "departamento",
+      "mes",
+      "temperature_2m_max_mean_weekly",
+      "relative_humidity_2m_min_mean_weekly",
+      "wind_speed_10m_max_mean_weekly",
+      "precipitation_sum_weekly"
+    ]
+  },
+  "filas": {
+    "train": 5546,
+    "validation": 1188
+  },
+  "orden_clases_interno": [
+    "Sin actividad",
+    "Bajo",
+    "Moderado",
+    "Alto"
+  ],
+  "orden_clases_visible": [
+    "Sin detecciones",
+    "Clúster 1",
+    "Clúster 2",
+    "Clúster 3"
+  ],
+  "particion_ajuste": "train",
+  "particion_evaluacion": "validation",
+  "entradas": {
+    "dataset": {
+      "ruta": "data/processed/modelado/dataset_modelado_nivel_actividad_firms.parquet",
+      "sha256": "74eb8f13fe109a0d999a6316a8bbf4b8d2d32ecaa7cc7d1257097aecbc292410"
+    },
+    "train": {
+      "ruta": "data/processed/modelado/splits/train_keys.parquet",
+      "sha256": "b03a934af04cc29fa7eb25c2f51d88a7025de98843fc1edd93638fa6c4cfa6eb"
+    },
+    "validation": {
+      "ruta": "data/processed/modelado/splits/validation_keys.parquet",
+      "sha256": "79aa76b0e6f3aadd4dab72ab78210ba038780e794cf4d33bbc94b715edfc8b2c"
+    },
+    "registro_seleccion": {
+      "ruta": "results/experimentos_entregable3.csv",
+      "sha256": "b81c15a99527256514077fc820620a67061e3427f9a36f65240cc0e7d11caa1e"
+    }
+  },
+  "control_historico": {
+    "tolerancia_absoluta": 1e-12,
+    "referencias": {
+      "dummy_most_frequent": {
+        "accuracy_validation": 0.627104377104377,
+        "balanced_accuracy_validation": 0.25,
+        "f1_macro_validation": 0.1927056389032591,
+        "f1_weighted_validation": 0.4833861985957174,
+        "precision_macro_validation": 0.1567760942760942,
+        "recall_macro_validation": 0.25,
+        "precision_sin_actividad": 0.627104377104377,
+        "recall_sin_actividad": 1.0,
+        "f1_sin_actividad": 0.7708225556130367,
+        "precision_bajo": 0.0,
+        "recall_bajo": 0.0,
+        "f1_bajo": 0.0,
+        "precision_moderado": 0.0,
+        "recall_moderado": 0.0,
+        "f1_moderado": 0.0,
+        "precision_alto": 0.0,
+        "recall_alto": 0.0,
+        "f1_alto": 0.0
+      },
+      "rf_tuned_v1": {
+        "accuracy_validation": 0.5749158249158249,
+        "balanced_accuracy_validation": 0.4257384810683894,
+        "f1_macro_validation": 0.405157100761655,
+        "f1_weighted_validation": 0.579287303986316,
+        "precision_macro_validation": 0.3965982727067523,
+        "recall_macro_validation": 0.4257384810683894,
+        "precision_sin_actividad": 0.7705146036161336,
+        "recall_sin_actividad": 0.7436241610738255,
+        "f1_sin_actividad": 0.7568306010928961,
+        "precision_bajo": 0.2771084337349397,
+        "recall_bajo": 0.2486486486486486,
+        "f1_bajo": 0.2621082621082621,
+        "precision_moderado": 0.2887700534759358,
+        "recall_moderado": 0.2842105263157894,
+        "f1_moderado": 0.2864721485411141,
+        "precision_alto": 0.25,
+        "recall_alto": 0.4264705882352941,
+        "f1_alto": 0.3152173913043478
+      }
+    }
+  }
+}
