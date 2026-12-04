@@ -6,6 +6,12 @@ El proyecto incluye la preparación del panel, construcción reproducible del ta
 
 > FIRMS registra focos de calor o anomalías térmicas. Una detección FIRMS no confirma por sí sola un incendio forestal.
 
+## Relación con el Proyecto de Ingeniería de Datos
+
+El PAA continúa el PID [Proyecto-LIDIA](https://github.com/pedrodesouza-code/Proyecto-LIDIA). Reutiliza el antecedente regional de detecciones FIRMS y el dashboard Streamlit de LIDIA como entorno de integración. La extracción homogénea Open-Meteo, el panel de modelado, el target estadístico, la comparación supervisada, el artefacto Random Forest V1 y el módulo de inferencia se desarrollaron para el PAA. El paquete de inferencia independiente contiene los recursos necesarios para ejecutarse.
+
+La comprobación de cierre usó PAA `796b9d1` y LIDIA `88132e3`. La revisión mínima de PAA para el módulo integrado es `7c5ec46edb6bd184385de3d2bf0364529840a7b3`. Estos identificadores corresponden a las revisiones comprobadas localmente. Los enlaces definitivos se fijan con el paquete institucional.
+
 ## Objetivo
 
 Clasificar el nivel semanal de actividad FIRMS de cada departamento utilizando contexto espacial y temporal junto con variables meteorológicas. El resultado es una estimación contemporánea de actividad FIRMS, no una predicción directa de incendios ni un pronóstico anticipado: las variables meteorológicas corresponden a la misma semana objetivo.
@@ -196,7 +202,17 @@ python -m streamlit run app/streamlit_app.py
 
 La aplicación usa el modelo y la metadata de `artifacts/`, el Parquet supervisado y los tres Parquet de claves en `data/processed/modelado/splits/`. El modo histórico recupera las 1.189 etiquetas reales uniendo por departamento y fecha de inicio de semana. El modo manual usa las claves de train y validation para calcular referencias de desarrollo. `app/demo_examples.parquet` conserva cinco ejemplos para trazabilidad y pruebas.
 
-Para usar el dashboard integrado, configurar `PAA_ROOT` con la ruta a este repositorio. La copia seleccionada debe contener el contrato de inferencia vigente en `src/inference.py`. El dashboard LIDIA usa su propio entorno.
+### Ejecución integrada en LIDIA
+
+Desde la raíz de la revisión compatible de LIDIA, en su entorno virtual:
+
+```sh
+python -m pip install -r requirements-dashboard.txt
+export PAA_ROOT=/ruta/absoluta/al/repositorio/PAA
+python -m streamlit run dashboard/main.py --server.address=127.0.0.1 --server.port=8503 --server.enableCORS=true
+```
+
+Abrir la página **PAA — Aprendizaje automático** en `http://127.0.0.1:8503/paa`. Su inferencia funciona con los archivos de `PAA_ROOT`. PostgreSQL se utiliza en las secciones ambientales de LIDIA. La verificación para documentar una ejecución institucional está en la [guía del servidor](docs/VERIFICACION_SERVIDOR_UTEC.md).
 
 ## Inferencia sin reentrenar
 
@@ -244,7 +260,7 @@ Consultar [entorno comprobado](docs/ENTORNO_VALIDADO.md), [inventario](docs/ARTE
 
 ## Reconstrucción de datos y reentrenamiento experimental
 
-La reconstrucción desde fuentes requiere `data/firms_2018_2025.parquet`, los crudos Open-Meteo de `data/raw/` y, según la etapa, los fragmentos de extracción excluidos por Git. El Parquet regional local tiene hash registrado. Se desconoce la consulta, URL exacta y fecha de descarga FIRMS. El catálogo validado Open-Meteo se conserva versionado. Consultar el [manifiesto FIRMS](docs/MANIFIESTO_DATOS_FIRMS.md) y la [reproducción del catálogo](docs/REPRODUCCION_CATALOGO_OPEN_METEO.md) antes de considerar una reconstrucción.
+La reconstrucción desde fuentes requiere `data/firms_2018_2025.parquet`, los crudos Open-Meteo de `data/raw/` y, según la etapa, los fragmentos de extracción excluidos por Git. El Parquet regional local tiene hash registrado. Se desconoce la consulta, URL exacta y fecha de descarga FIRMS. El catálogo validado Open-Meteo se conserva versionado. El Parquet supervisado y las claves versionadas permiten reproducir inferencias y métricas con el modelo congelado. Una reconstrucción bit a bit desde las fuentes requiere los insumos originales y su procedencia, incluida la consulta FIRMS que hoy se desconoce. Consultar el [manifiesto FIRMS](docs/MANIFIESTO_DATOS_FIRMS.md) y la [reproducción del catálogo](docs/REPRODUCCION_CATALOGO_OPEN_METEO.md) antes de considerar una reconstrucción.
 
 Para reconstrucción, revisar `src/build_firms_department_week*.py`, `src/build_firms_history_2017_2025.py`, `src/extract_open_meteo.py` y `src/build_*open_meteo*.py`. Desde el panel integrado, el flujo experimental pasa por `Calidad_Preparacion_Datos.ipynb`, `Analisis_No_supervisado.ipynb`, `Preparacion_Dataset_Modelado.ipynb`, los notebooks `00…04` de `experimentos/` y `Comparacion_Modelos.ipynb`. El flujo de sensibilidad se documenta en `Analisis_Puntos_4_6_Plus.ipynb`.
 
